@@ -62,3 +62,4 @@ Adopt the habit of setting the mix knob before anything else, every single time.
 Softube and Fix Flanger And Doubler are trademarks of Softube AB. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour and available controls may differ between plugin versions.
 
 <!-- m:7112c7960f -->
+
